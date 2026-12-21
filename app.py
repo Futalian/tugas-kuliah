@@ -24,7 +24,7 @@ TASKS = [
         "kode_mk": "FI101", "matkul": "Fisika Dasar", "semester": 1,
         "deskripsi": "Integrasi numerik metode Euler untuk lintasan proyektil dengan gaya hambat kuadratik.",
         "kata_kunci": "euler kinematika proyektil",
-        "path": "semester-1/fisika-dasar/gerak_parabola.py",
+        "path": "semester-1/algoritma/PROYEK Akhir ALPRO 2026.pdf",
         "kode": """def langkah(x, y, vx, vy, dt, k=0.01, g=9.81):
     v = (vx**2 + vy**2) ** 0.5
     vx -= k * v * vx * dt
